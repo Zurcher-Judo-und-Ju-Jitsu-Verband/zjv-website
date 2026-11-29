@@ -2,3 +2,5 @@
 .github/
 .gitignore
 .rsyncignore
+/.env
+/drive-report/
